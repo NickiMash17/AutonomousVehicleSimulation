@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutonomousVehicleSimulation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c130e368835dde684ba9c90cd0e9ff462f8dbf28")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutonomousVehicleSimulation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutonomousVehicleSimulation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
